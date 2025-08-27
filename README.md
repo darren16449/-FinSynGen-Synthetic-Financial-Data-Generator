@@ -53,6 +53,8 @@ This project integrates:
 ---
 
 ## 🧠 Prompt Example  
+Generate synthetic log returns for a high-risk crypto asset
+with extreme volatility and fat tails over a 60-day period.
 
 ---
 
